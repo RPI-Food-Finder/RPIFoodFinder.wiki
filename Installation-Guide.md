@@ -25,7 +25,10 @@ Click on that big blue button! Your version numbers may be higher than the one o
 
 4. The SDK comes in a .zip file so you will need to extract it. 
 
-5. After the extraction is finished you can move it to another directory that won't be touched but can be easily accessed. For example my Flutter SDK is in a custom "SDK" folder I made in my documents directory. Keep this path in mind. Mine being C:\...\\...\Documents\SDK\flutter_windows_3.7.0-stable\flutter
+5. After the extraction is finished you can move it to another directory that won't be touched but can be easily accessed. For example my Flutter SDK is in a custom "SDK" folder I made in my documents directory. Keep this path in mind. Mine being .\Documents\SDK\flutter_windows_3.7.0-stable\flutter
+
+6. You will need to update your Path environment
+**NOT DONE**
 
 
 
