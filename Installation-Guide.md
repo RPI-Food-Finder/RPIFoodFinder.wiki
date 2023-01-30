@@ -27,13 +27,32 @@ Click on that big blue button! Your version numbers may be higher than the one o
 
 5. After the extraction is finished you can move it to another directory that won't be touched but can be easily accessed. For example my Flutter SDK is in a custom "SDK" folder I made in my documents directory. Keep this path in mind. Mine being .\Documents\SDK\flutter_windows_3.7.0-stable\flutter
 
-6. You will need to update your Path environment
-**NOT DONE**
+6. You will need to update your Path environment. Just follow the guide the flutter devs give us.
+<img src="https://user-images.githubusercontent.com/67553651/215575813-1bc32354-244d-40d0-92a0-db5fd5a6a47d.png" alt="image2" width="800"/>
 
+When you do the first bullet point this nice little window should show up on your screen.
+
+<img src="https://user-images.githubusercontent.com/67553651/215578273-24bf5619-122f-4966-8c4d-0f739789e884.png" alt="image3" width="400"/>
+
+Click on environment variables.
+Then another window should pop up.
+
+<img src="https://user-images.githubusercontent.com/67553651/215579324-f45b8e45-e323-4e33-a97f-7f7063228085.png" alt="image3" width="400"/>
+
+Click Path (If it doesn't exists make one) then click on edit.
+You should be brought to one last screen.
+Just click the box that says "new" on the right and paste in the location of your flutter bin folder.
+It should have the same path as the sdk but with a \bin after it. For example mine is: .\Documents\SDK\flutter_windows_3.7.0-stable\flutter\bin. Just click on all the buttons that say okay to save and close the windows.
+
+7. Assuming you didn't mess anything up. Open up windows PowerShell or Command Prompt and type in "flutter doctor". Then hit enter to run the command.
+After a text dump of stuff you may see something like this.
+<img src="https://user-images.githubusercontent.com/67553651/215582691-5a04e10f-fd80-4a64-9fb8-3d0929cb5493.png" alt="image4" width="600"/>
+
+If you do. You downloaded the SDK! Now solve all your issues on your own. The android studio issue will be covered in the next part of this guide.
 
 
 ## Android Studio
-
+Follow this guide if you don't have android studio or need to connect it to flutter.
 
 ## Visual Studio Code
 This part of the guide is on Visual Studio Code. You can use any IDE you prefer to develop and it is encouraged you use what is comfortable! This is just a place where some Visual Studio Code Extensions are linked to make your developer experience just a little easier.
