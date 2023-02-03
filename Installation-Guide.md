@@ -54,5 +54,10 @@ If you do. You downloaded the SDK! Now solve all your issues on your own. The an
 ## Android Studio
 Follow this guide if you don't have android studio or need to connect it to flutter.
 
+1. [Download](https://developer.android.com/studio) and [install](https://developer.android.com/studio/install) Android Studio.
+
+2. When you are done run flutter doctor and make sure it is installed. It should look something like this if installed correctly.
+{Image of flutter doctor after android studio is done}
+
 ## Visual Studio Code
 This part of the guide is on Visual Studio Code. You can use any IDE you prefer to develop and it is encouraged you use what is comfortable! This is just a place where some Visual Studio Code Extensions are linked to make your developer experience just a little easier.
