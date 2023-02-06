@@ -56,8 +56,25 @@ Follow this guide if you don't have android studio or need to connect it to flut
 
 1. [Download](https://developer.android.com/studio) and [install](https://developer.android.com/studio/install) Android Studio.
 
+
 2. When you are done run flutter doctor and make sure it is installed. It should look something like this if installed correctly.
-{Image of flutter doctor after android studio is done}
+<img src="https://user-images.githubusercontent.com/67553651/217076201-599f00d7-728a-4edd-a697-a98352ce0109.png" alt="image5" width="600">
+
+There is a chance you get a "Unable to find bundled java version error"
+
+<img src="https://user-images.githubusercontent.com/67553651/217075126-f4a6c5be-14fd-4d12-891f-b6826c5cf25f.png" alt="image6" width="600" />
+
+To fix this find the location of your android studio directory. Take everything in the "jbe" folder, copy and paste the contents into the "jre" folder(if it exists).
+
+3. Now you need to connect your android studio to flutter.
 
 ## Visual Studio Code
 This part of the guide is on Visual Studio Code. You can use any IDE you prefer to develop and it is encouraged you use what is comfortable! This is just a place where some Visual Studio Code Extensions are linked to make your developer experience just a little easier.
+
+***Flutter VS Code Extension*** - Dart-Code.flutter : Technically this is the only one you need but we're just gonna use the rest of the wiki page to include some other vs-code extensions.
+
+Comment Extension - aaron-bond.better-comments : You may see some weird "!" and "TODO" after certain comments. This extensions color codes them so they standout from the regular comments. Recommended but not needed.
+
+Spell checker - streetsidesoftware.code-spell-checker : We will laugh at you if you can't spell \s.
+
+Custom Icons - PKief.material-icon-theme : This isn't useful at all but it makes your explorer look prettier.
