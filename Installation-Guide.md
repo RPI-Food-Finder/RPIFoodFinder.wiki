@@ -66,10 +66,39 @@ There is a chance you get a "Unable to find bundled java version error"
 
 To fix this find the location of your android studio directory. Take everything in the "jbe" folder, copy and paste the contents into the "jre" folder(if it exists).
 
-3. Now you need to connect your android studio to flutter.
+3. Open up Android Studio, click More Actions, then Virtual Device Manager
+
+<img src="https://user-images.githubusercontent.com/67553651/221082892-4ad305dd-eca1-4859-a6df-cc7cf6883357.png" alt="image7" width="400">
+
+4. On the top left corner click on create device. Then select phone and the type (see below picture for example).
+
+<img src="https://user-images.githubusercontent.com/67553651/221087655-9ca0abaf-4c77-475b-95cd-56c6a9e2d9c6.png" alt="image8" width="700">
+
+5. You will need to select a system image next. I recommend Tiramisu at the time of this guide being made but anything with an x86 intruction set will work. Also the higher the api level the better but anything works for the most part.
+
+6. You will then need to verify your configuration. Make sure you select Hardware-GLES as your emulated performance. Then run to make sure everything is working.
+
+<img src="https://user-images.githubusercontent.com/67553651/221091613-6fcea39a-71b3-41dd-b3f1-200956250c41.png" alt="image9" width="700">
+
+If you are getting the "cmdline-tools component is missing" error on flutter doctor follow these next step otherwise skip.
+
+7. To get cmdline-tools working go back to the main page of android studio. Click the "More Actions" drop down then "SDK Manager". From there click on the SDK Tools tab and select Command-line Tools (latest). Then click apply to make the changes go through. Example of what you screen should look like before hitting apply.
+
+<img src="https://user-images.githubusercontent.com/67553651/221101706-e35ba5eb-55b3-443e-8641-616bd865b844.png" alt="image10" width="600">
+
+8. You're flutter doctor should look something like this if you followed all the steps and fixed any other errors.
+
+<img src="https://user-images.githubusercontent.com/67553651/221102083-5e0edf38-b458-4498-a677-2e6b9398cebc.png" alt="image11" width="600">
+
+9. Enter "flutter doctor --android-licenses" into your command line and accept all licenses
+
+10. Celebrate because flutter should be fully installed!!! (make sure your flutter doctor looks like this)
+
+<img src="https://user-images.githubusercontent.com/67553651/221102461-76c0f8d5-b66d-4c0b-a27e-4ed2fda8de4d.png" alt="image12" width="600">
+
 
 ## Visual Studio Code
-This part of the guide is on Visual Studio Code. You can use any IDE you prefer to develop and it is encouraged you use what is comfortable! This is just a place where some Visual Studio Code Extensions are linked to make your developer experience just a little easier.
+This part of the guide is on Visual Studio Code. You can use any IDE you prefer to develop and it is encouraged you use what is comfortable! The flutter docs actually show you how to integrate flutter into other IDEs like [Intellij](https://docs.flutter.dev/get-started/editor?tab=androidstudio) and [Emacs](https://docs.flutter.dev/get-started/editor?tab=emacs). This is just a place where some Visual Studio Code Extensions are linked to make your developer experience just a little easier.
 
 ***Flutter VS Code Extension*** - Dart-Code.flutter : Technically this is the only one you need but we're just gonna use the rest of the wiki page to include some other vs-code extensions.
 
