@@ -16,9 +16,33 @@ For those new to GitHub or that have never opened an issue before this will be a
 This applies to users and devs as anyone could be new to GitHub. To start off you will need to create an account. Do that first them comeback!
 
 1. To begin you will need to go to the main page of the repository. Use the below picture as reference.
+
 <img src=https://user-images.githubusercontent.com/67553651/226118348-00a1e6a8-5d2b-4925-9006-880f30c6b6f8.png alt=image1 width=800 />
 
-Not Done btw
+2. You then need to select the issues tab. Use the below picture as reference.
+
+<img src=https://user-images.githubusercontent.com/67553651/227275897-e78c3f7e-dbd9-4c53-9e3f-432befa65e57.png alt=image2 width=800 />
+
+3. From there you click on new issue. Use the below picture as reference.
+
+<img src=https://user-images.githubusercontent.com/67553651/227287685-0abfafaa-f87c-4eda-a52c-35db57d53530.png alt=image3 width=800 />
+
+4. You should see our lovely list of issue templates. If you are developer for RPI Food Finder read our issue standards [here](#For-Devs) and if you are a user you can read our standards [here](#For-Users)
+
+<img src=https://user-images.githubusercontent.com/67553651/227323049-87c0c13e-cb9f-46d1-8e96-e877919b4550.png alt=image4 width=800 />
+
+5. For the sake of this guide I am going to fill out a bug report issue but you can click on what ever template pertains to your issue. Here is what it looks like once opened. (What ever template you select may look a little different but the following steps still apply)
+
+<img src=https://user-images.githubusercontent.com/67553651/227333298-2ee7d72a-483e-4743-b6de-74e9da8bbcec.png alt=image5 width=1000 />
+
+6. We are going to break down each section of issues. First we have the title, referenced below. The title is the name of your issue and what others see from the main issue page. You use this to generally describe the issue form you are filling out. For example I may rename this title to "[BUG] Can't see commons dining hall menu".
+
+<img src=https://user-images.githubusercontent.com/67553651/227334290-f01e02e3-8392-423b-abc1-9067f5723079.png alt=image6 width=800 />
+
+7. Next we have the body of the issues. This is where you put the information pertaining to your issue. This can be one or multiple text boxes. Each one has a name, a short description of the contents, and a little example of what you can write.
+
+<img src=https://user-images.githubusercontent.com/67553651/227356455-08895fea-a5c1-46b0-bdc8-a72643b4562e.png alt=image7 width=800 />
+
 
 ## For Users
 This is less of a guide on how to create issue but what we expect to see out of user made issues.
