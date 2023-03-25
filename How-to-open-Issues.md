@@ -43,6 +43,15 @@ This applies to users and devs as anyone could be new to GitHub. To start off yo
 
 <img src=https://user-images.githubusercontent.com/67553651/227356455-08895fea-a5c1-46b0-bdc8-a72643b4562e.png alt=image7 width=800 />
 
+8. On the right of the body we can see some extra information pertaining to the issues. If you are a User don't worry about this step and just skip to the next one. If you are a dev you mainly need to pay attention to the assignee and labels. Assignee is who is currently assigned to an issue, so if you want to work on an issue assign yourself to it. Labels are a way for use to categorize issues in the repository. Most of them are pretty self explanatory but [here](https://github.com/RPI-Food-Finder/RPIFoodFinder/wiki/Issue-Label-Guide) is a guide anyways.
+
+<img src=https://user-images.githubusercontent.com/67553651/227642155-8e52e659-8675-4d5a-95af-664c47073bde.png alt=image8 width=400 />
+
+9. Finally, after filling out all necessary information you can submit the issue by clicking the big submit new issue button at the bottom. Referenced here.
+
+<img src=https://user-images.githubusercontent.com/67553651/227734510-ecb3a540-a8c5-44a5-8928-475116482e97.png alt=image9 width=800 />
+
+10. Congratulations you have create a new issue! You can continue reading to see our standards for user and developer issues.
 
 ## For Users
 This is less of a guide on how to create issue but what we expect to see out of user made issues.
